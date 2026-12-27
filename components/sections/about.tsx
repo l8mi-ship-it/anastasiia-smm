@@ -28,7 +28,7 @@ export function About() {
           </svg>
           <div className="rise relative size-full overflow-hidden rounded-full" style={{ '--d': 1.2 } as CSSProperties}>
             <Image
-              src={about.photo || '/placeholder.svg'}
+              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ''}${about.photo || '/placeholder.svg'}`}
               alt={about.photoAlt}
               fill
               sizes="(max-width: 768px) 78vw, 440px"

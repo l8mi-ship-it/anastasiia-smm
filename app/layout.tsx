@@ -22,8 +22,8 @@ export const metadata: Metadata = {
   description: content.meta.description,
   generator: 'v0.app',
   icons: {
-    icon: [{ url: '/icon.svg', type: 'image/svg+xml' }],
-    apple: '/apple-icon.png',
+    icon: [{ url: `${process.env.NEXT_PUBLIC_BASE_PATH || ''}/icon.svg`, type: 'image/svg+xml' }],
+    apple: `${process.env.NEXT_PUBLIC_BASE_PATH || ''}/apple-icon.png`,
   },
 }
 
